@@ -1,0 +1,361 @@
+month,branch,service,patients,revenue
+2024-01,Clifton,Cleaning,50,200000
+2024-01,Clifton,Filling,17,85000
+2024-01,Clifton,Root Canal,11,198000
+2024-01,Clifton,Braces,27,4050000
+2024-01,Clifton,Whitening,25,500000
+2024-01,Gulshan,Cleaning,24,96000
+2024-01,Gulshan,Filling,18,90000
+2024-01,Gulshan,Root Canal,16,288000
+2024-01,Gulshan,Braces,44,6600000
+2024-01,Gulshan,Whitening,15,300000
+2024-01,North Nazimabad,Cleaning,47,188000
+2024-01,North Nazimabad,Filling,37,185000
+2024-01,North Nazimabad,Root Canal,12,216000
+2024-01,North Nazimabad,Braces,11,1650000
+2024-01,North Nazimabad,Whitening,15,300000
+2024-02,Clifton,Cleaning,23,92000
+2024-02,Clifton,Filling,24,120000
+2024-02,Clifton,Root Canal,42,756000
+2024-02,Clifton,Braces,48,7200000
+2024-02,Clifton,Whitening,11,220000
+2024-02,Gulshan,Cleaning,45,180000
+2024-02,Gulshan,Filling,22,110000
+2024-02,Gulshan,Root Canal,44,792000
+2024-02,Gulshan,Braces,36,5400000
+2024-02,Gulshan,Whitening,24,480000
+2024-02,North Nazimabad,Cleaning,38,152000
+2024-02,North Nazimabad,Filling,47,235000
+2024-02,North Nazimabad,Root Canal,27,486000
+2024-02,North Nazimabad,Braces,10,1500000
+2024-02,North Nazimabad,Whitening,20,400000
+2024-03,Clifton,Cleaning,37,148000
+2024-03,Clifton,Filling,31,155000
+2024-03,Clifton,Root Canal,27,486000
+2024-03,Clifton,Braces,19,2850000
+2024-03,Clifton,Whitening,23,460000
+2024-03,Gulshan,Cleaning,31,124000
+2024-03,Gulshan,Filling,16,80000
+2024-03,Gulshan,Root Canal,15,270000
+2024-03,Gulshan,Braces,34,5100000
+2024-03,Gulshan,Whitening,16,320000
+2024-03,North Nazimabad,Cleaning,32,128000
+2024-03,North Nazimabad,Filling,32,160000
+2024-03,North Nazimabad,Root Canal,48,864000
+2024-03,North Nazimabad,Braces,26,3900000
+2024-03,North Nazimabad,Whitening,12,240000
+2024-04,Clifton,Cleaning,39,156000
+2024-04,Clifton,Filling,44,220000
+2024-04,Clifton,Root Canal,17,306000
+2024-04,Clifton,Braces,34,5100000
+2024-04,Clifton,Whitening,15,300000
+2024-04,Gulshan,Cleaning,45,180000
+2024-04,Gulshan,Filling,28,140000
+2024-04,Gulshan,Root Canal,50,900000
+2024-04,Gulshan,Braces,49,7350000
+2024-04,Gulshan,Whitening,33,660000
+2024-04,North Nazimabad,Cleaning,46,184000
+2024-04,North Nazimabad,Filling,22,110000
+2024-04,North Nazimabad,Root Canal,14,252000
+2024-04,North Nazimabad,Braces,12,1800000
+2024-04,North Nazimabad,Whitening,24,480000
+2024-05,Clifton,Cleaning,28,112000
+2024-05,Clifton,Filling,15,75000
+2024-05,Clifton,Root Canal,24,432000
+2024-05,Clifton,Braces,16,2400000
+2024-05,Clifton,Whitening,34,680000
+2024-05,Gulshan,Cleaning,27,108000
+2024-05,Gulshan,Filling,39,195000
+2024-05,Gulshan,Root Canal,50,900000
+2024-05,Gulshan,Braces,33,4950000
+2024-05,Gulshan,Whitening,20,400000
+2024-05,North Nazimabad,Cleaning,33,132000
+2024-05,North Nazimabad,Filling,32,160000
+2024-05,North Nazimabad,Root Canal,23,414000
+2024-05,North Nazimabad,Braces,27,4050000
+2024-05,North Nazimabad,Whitening,14,280000
+2024-06,Clifton,Cleaning,48,192000
+2024-06,Clifton,Filling,50,250000
+2024-06,Clifton,Root Canal,20,360000
+2024-06,Clifton,Braces,44,6600000
+2024-06,Clifton,Whitening,25,500000
+2024-06,Gulshan,Cleaning,20,80000
+2024-06,Gulshan,Filling,39,195000
+2024-06,Gulshan,Root Canal,34,612000
+2024-06,Gulshan,Braces,27,4050000
+2024-06,Gulshan,Whitening,50,1000000
+2024-06,North Nazimabad,Cleaning,45,180000
+2024-06,North Nazimabad,Filling,24,120000
+2024-06,North Nazimabad,Root Canal,30,540000
+2024-06,North Nazimabad,Braces,13,1950000
+2024-06,North Nazimabad,Whitening,24,480000
+2024-07,Clifton,Cleaning,12,48000
+2024-07,Clifton,Filling,30,150000
+2024-07,Clifton,Root Canal,35,630000
+2024-07,Clifton,Braces,27,4050000
+2024-07,Clifton,Whitening,14,280000
+2024-07,Gulshan,Cleaning,23,92000
+2024-07,Gulshan,Filling,46,230000
+2024-07,Gulshan,Root Canal,30,540000
+2024-07,Gulshan,Braces,23,3450000
+2024-07,Gulshan,Whitening,41,820000
+2024-07,North Nazimabad,Cleaning,35,140000
+2024-07,North Nazimabad,Filling,39,195000
+2024-07,North Nazimabad,Root Canal,19,342000
+2024-07,North Nazimabad,Braces,26,3900000
+2024-07,North Nazimabad,Whitening,18,360000
+2024-08,Clifton,Cleaning,25,100000
+2024-08,Clifton,Filling,45,225000
+2024-08,Clifton,Root Canal,44,792000
+2024-08,Clifton,Braces,26,3900000
+2024-08,Clifton,Whitening,47,940000
+2024-08,Gulshan,Cleaning,37,148000
+2024-08,Gulshan,Filling,47,235000
+2024-08,Gulshan,Root Canal,35,630000
+2024-08,Gulshan,Braces,33,4950000
+2024-08,Gulshan,Whitening,24,480000
+2024-08,North Nazimabad,Cleaning,18,72000
+2024-08,North Nazimabad,Filling,42,210000
+2024-08,North Nazimabad,Root Canal,41,738000
+2024-08,North Nazimabad,Braces,15,2250000
+2024-08,North Nazimabad,Whitening,13,260000
+2024-09,Clifton,Cleaning,17,68000
+2024-09,Clifton,Filling,19,95000
+2024-09,Clifton,Root Canal,50,900000
+2024-09,Clifton,Braces,20,3000000
+2024-09,Clifton,Whitening,37,740000
+2024-09,Gulshan,Cleaning,48,192000
+2024-09,Gulshan,Filling,14,70000
+2024-09,Gulshan,Root Canal,34,612000
+2024-09,Gulshan,Braces,34,5100000
+2024-09,Gulshan,Whitening,48,960000
+2024-09,North Nazimabad,Cleaning,39,156000
+2024-09,North Nazimabad,Filling,43,215000
+2024-09,North Nazimabad,Root Canal,26,468000
+2024-09,North Nazimabad,Braces,45,6750000
+2024-09,North Nazimabad,Whitening,10,200000
+2024-10,Clifton,Cleaning,17,68000
+2024-10,Clifton,Filling,44,220000
+2024-10,Clifton,Root Canal,27,486000
+2024-10,Clifton,Braces,31,4650000
+2024-10,Clifton,Whitening,17,340000
+2024-10,Gulshan,Cleaning,28,112000
+2024-10,Gulshan,Filling,37,185000
+2024-10,Gulshan,Root Canal,20,360000
+2024-10,Gulshan,Braces,39,5850000
+2024-10,Gulshan,Whitening,10,200000
+2024-10,North Nazimabad,Cleaning,26,104000
+2024-10,North Nazimabad,Filling,42,210000
+2024-10,North Nazimabad,Root Canal,21,378000
+2024-10,North Nazimabad,Braces,42,6300000
+2024-10,North Nazimabad,Whitening,16,320000
+2024-11,Clifton,Cleaning,50,200000
+2024-11,Clifton,Filling,29,145000
+2024-11,Clifton,Root Canal,50,900000
+2024-11,Clifton,Braces,42,6300000
+2024-11,Clifton,Whitening,48,960000
+2024-11,Gulshan,Cleaning,22,88000
+2024-11,Gulshan,Filling,19,95000
+2024-11,Gulshan,Root Canal,33,594000
+2024-11,Gulshan,Braces,20,3000000
+2024-11,Gulshan,Whitening,44,880000
+2024-11,North Nazimabad,Cleaning,43,172000
+2024-11,North Nazimabad,Filling,10,50000
+2024-11,North Nazimabad,Root Canal,48,864000
+2024-11,North Nazimabad,Braces,30,4500000
+2024-11,North Nazimabad,Whitening,41,820000
+2024-12,Clifton,Cleaning,11,44000
+2024-12,Clifton,Filling,17,85000
+2024-12,Clifton,Root Canal,33,594000
+2024-12,Clifton,Braces,29,4350000
+2024-12,Clifton,Whitening,25,500000
+2024-12,Gulshan,Cleaning,13,52000
+2024-12,Gulshan,Filling,25,125000
+2024-12,Gulshan,Root Canal,46,828000
+2024-12,Gulshan,Braces,15,2250000
+2024-12,Gulshan,Whitening,15,300000
+2024-12,North Nazimabad,Cleaning,41,164000
+2024-12,North Nazimabad,Filling,14,70000
+2024-12,North Nazimabad,Root Canal,44,792000
+2024-12,North Nazimabad,Braces,18,2700000
+2024-12,North Nazimabad,Whitening,18,360000
+2025-01,Clifton,Cleaning,40,160000
+2025-01,Clifton,Filling,45,225000
+2025-01,Clifton,Root Canal,20,360000
+2025-01,Clifton,Braces,26,3900000
+2025-01,Clifton,Whitening,43,860000
+2025-01,Gulshan,Cleaning,48,192000
+2025-01,Gulshan,Filling,37,185000
+2025-01,Gulshan,Root Canal,23,414000
+2025-01,Gulshan,Braces,44,6600000
+2025-01,Gulshan,Whitening,22,440000
+2025-01,North Nazimabad,Cleaning,29,116000
+2025-01,North Nazimabad,Filling,35,175000
+2025-01,North Nazimabad,Root Canal,33,594000
+2025-01,North Nazimabad,Braces,38,5700000
+2025-01,North Nazimabad,Whitening,43,860000
+2025-02,Clifton,Cleaning,38,152000
+2025-02,Clifton,Filling,17,85000
+2025-02,Clifton,Root Canal,25,450000
+2025-02,Clifton,Braces,24,3600000
+2025-02,Clifton,Whitening,14,280000
+2025-02,Gulshan,Cleaning,31,124000
+2025-02,Gulshan,Filling,11,55000
+2025-02,Gulshan,Root Canal,47,846000
+2025-02,Gulshan,Braces,45,6750000
+2025-02,Gulshan,Whitening,24,480000
+2025-02,North Nazimabad,Cleaning,47,188000
+2025-02,North Nazimabad,Filling,24,120000
+2025-02,North Nazimabad,Root Canal,10,180000
+2025-02,North Nazimabad,Braces,14,2100000
+2025-02,North Nazimabad,Whitening,50,1000000
+2025-03,Clifton,Cleaning,13,52000
+2025-03,Clifton,Filling,24,120000
+2025-03,Clifton,Root Canal,14,252000
+2025-03,Clifton,Braces,12,1800000
+2025-03,Clifton,Whitening,31,620000
+2025-03,Gulshan,Cleaning,14,56000
+2025-03,Gulshan,Filling,42,210000
+2025-03,Gulshan,Root Canal,25,450000
+2025-03,Gulshan,Braces,27,4050000
+2025-03,Gulshan,Whitening,41,820000
+2025-03,North Nazimabad,Cleaning,23,92000
+2025-03,North Nazimabad,Filling,44,220000
+2025-03,North Nazimabad,Root Canal,18,324000
+2025-03,North Nazimabad,Braces,46,6900000
+2025-03,North Nazimabad,Whitening,46,920000
+2025-04,Clifton,Cleaning,40,160000
+2025-04,Clifton,Filling,25,125000
+2025-04,Clifton,Root Canal,40,720000
+2025-04,Clifton,Braces,36,5400000
+2025-04,Clifton,Whitening,22,440000
+2025-04,Gulshan,Cleaning,16,64000
+2025-04,Gulshan,Filling,16,80000
+2025-04,Gulshan,Root Canal,37,666000
+2025-04,Gulshan,Braces,32,4800000
+2025-04,Gulshan,Whitening,37,740000
+2025-04,North Nazimabad,Cleaning,36,144000
+2025-04,North Nazimabad,Filling,39,195000
+2025-04,North Nazimabad,Root Canal,13,234000
+2025-04,North Nazimabad,Braces,16,2400000
+2025-04,North Nazimabad,Whitening,13,260000
+2025-05,Clifton,Cleaning,35,140000
+2025-05,Clifton,Filling,31,155000
+2025-05,Clifton,Root Canal,16,288000
+2025-05,Clifton,Braces,25,3750000
+2025-05,Clifton,Whitening,22,440000
+2025-05,Gulshan,Cleaning,22,88000
+2025-05,Gulshan,Filling,44,220000
+2025-05,Gulshan,Root Canal,38,684000
+2025-05,Gulshan,Braces,18,2700000
+2025-05,Gulshan,Whitening,37,740000
+2025-05,North Nazimabad,Cleaning,21,84000
+2025-05,North Nazimabad,Filling,27,135000
+2025-05,North Nazimabad,Root Canal,39,702000
+2025-05,North Nazimabad,Braces,25,3750000
+2025-05,North Nazimabad,Whitening,14,280000
+2025-06,Clifton,Cleaning,38,152000
+2025-06,Clifton,Filling,45,225000
+2025-06,Clifton,Root Canal,16,288000
+2025-06,Clifton,Braces,13,1950000
+2025-06,Clifton,Whitening,44,880000
+2025-06,Gulshan,Cleaning,10,40000
+2025-06,Gulshan,Filling,15,75000
+2025-06,Gulshan,Root Canal,25,450000
+2025-06,Gulshan,Braces,20,3000000
+2025-06,Gulshan,Whitening,36,720000
+2025-06,North Nazimabad,Cleaning,41,164000
+2025-06,North Nazimabad,Filling,40,200000
+2025-06,North Nazimabad,Root Canal,23,414000
+2025-06,North Nazimabad,Braces,35,5250000
+2025-06,North Nazimabad,Whitening,13,260000
+2025-07,Clifton,Cleaning,20,80000
+2025-07,Clifton,Filling,34,170000
+2025-07,Clifton,Root Canal,10,180000
+2025-07,Clifton,Braces,34,5100000
+2025-07,Clifton,Whitening,26,520000
+2025-07,Gulshan,Cleaning,39,156000
+2025-07,Gulshan,Filling,28,140000
+2025-07,Gulshan,Root Canal,37,666000
+2025-07,Gulshan,Braces,45,6750000
+2025-07,Gulshan,Whitening,41,820000
+2025-07,North Nazimabad,Cleaning,19,76000
+2025-07,North Nazimabad,Filling,22,110000
+2025-07,North Nazimabad,Root Canal,28,504000
+2025-07,North Nazimabad,Braces,23,3450000
+2025-07,North Nazimabad,Whitening,13,260000
+2025-08,Clifton,Cleaning,47,188000
+2025-08,Clifton,Filling,44,220000
+2025-08,Clifton,Root Canal,13,234000
+2025-08,Clifton,Braces,30,4500000
+2025-08,Clifton,Whitening,13,260000
+2025-08,Gulshan,Cleaning,13,52000
+2025-08,Gulshan,Filling,47,235000
+2025-08,Gulshan,Root Canal,40,720000
+2025-08,Gulshan,Braces,42,6300000
+2025-08,Gulshan,Whitening,43,860000
+2025-08,North Nazimabad,Cleaning,20,80000
+2025-08,North Nazimabad,Filling,13,65000
+2025-08,North Nazimabad,Root Canal,42,756000
+2025-08,North Nazimabad,Braces,15,2250000
+2025-08,North Nazimabad,Whitening,21,420000
+2025-09,Clifton,Cleaning,14,56000
+2025-09,Clifton,Filling,48,240000
+2025-09,Clifton,Root Canal,14,252000
+2025-09,Clifton,Braces,25,3750000
+2025-09,Clifton,Whitening,35,700000
+2025-09,Gulshan,Cleaning,17,68000
+2025-09,Gulshan,Filling,46,230000
+2025-09,Gulshan,Root Canal,25,450000
+2025-09,Gulshan,Braces,47,7050000
+2025-09,Gulshan,Whitening,48,960000
+2025-09,North Nazimabad,Cleaning,12,48000
+2025-09,North Nazimabad,Filling,49,245000
+2025-09,North Nazimabad,Root Canal,15,270000
+2025-09,North Nazimabad,Braces,36,5400000
+2025-09,North Nazimabad,Whitening,47,940000
+2025-10,Clifton,Cleaning,46,184000
+2025-10,Clifton,Filling,43,215000
+2025-10,Clifton,Root Canal,30,540000
+2025-10,Clifton,Braces,26,3900000
+2025-10,Clifton,Whitening,23,460000
+2025-10,Gulshan,Cleaning,30,120000
+2025-10,Gulshan,Filling,25,125000
+2025-10,Gulshan,Root Canal,26,468000
+2025-10,Gulshan,Braces,35,5250000
+2025-10,Gulshan,Whitening,18,360000
+2025-10,North Nazimabad,Cleaning,29,116000
+2025-10,North Nazimabad,Filling,39,195000
+2025-10,North Nazimabad,Root Canal,30,540000
+2025-10,North Nazimabad,Braces,14,2100000
+2025-10,North Nazimabad,Whitening,10,200000
+2025-11,Clifton,Cleaning,39,156000
+2025-11,Clifton,Filling,49,245000
+2025-11,Clifton,Root Canal,46,828000
+2025-11,Clifton,Braces,16,2400000
+2025-11,Clifton,Whitening,14,280000
+2025-11,Gulshan,Cleaning,44,176000
+2025-11,Gulshan,Filling,23,115000
+2025-11,Gulshan,Root Canal,42,756000
+2025-11,Gulshan,Braces,26,3900000
+2025-11,Gulshan,Whitening,18,360000
+2025-11,North Nazimabad,Cleaning,32,128000
+2025-11,North Nazimabad,Filling,14,70000
+2025-11,North Nazimabad,Root Canal,25,450000
+2025-11,North Nazimabad,Braces,33,4950000
+2025-11,North Nazimabad,Whitening,28,560000
+2025-12,Clifton,Cleaning,20,80000
+2025-12,Clifton,Filling,38,190000
+2025-12,Clifton,Root Canal,44,792000
+2025-12,Clifton,Braces,29,4350000
+2025-12,Clifton,Whitening,49,980000
+2025-12,Gulshan,Cleaning,43,172000
+2025-12,Gulshan,Filling,10,50000
+2025-12,Gulshan,Root Canal,45,810000
+2025-12,Gulshan,Braces,29,4350000
+2025-12,Gulshan,Whitening,16,320000
+2025-12,North Nazimabad,Cleaning,18,72000
+2025-12,North Nazimabad,Filling,26,130000
+2025-12,North Nazimabad,Root Canal,17,306000
+2025-12,North Nazimabad,Braces,16,2400000
+2025-12,North Nazimabad,Whitening,45,900000

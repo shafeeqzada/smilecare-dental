@@ -3,7 +3,7 @@
 All data is simulated. No real patient data or market research is used.
 
 ## Services (PKR, per patient)
-| Service | Price | Cost | Reason |
+| Service | Normal price | Cost | Reason |
 |---|---|---|---|
 | Cleaning | 4,000 | 900 | Quick and simple |
 | Filling | 5,000 | 1,200 | Needs filling material |
@@ -18,8 +18,13 @@ All data is simulated. No real patient data or market research is used.
 | Gulshan | 300,000 | 900,000 | 220 | Medium branch |
 | North Nazimabad | 200,000 | 700,000 | 180 | Smallest branch |
 
+## How the data is generated
+- Prices vary up to 15% around the normal price each month.
+- Patients respond to price using assumed elasticities: Cleaning -0.8, Filling -0.5, Root Canal -0.3, Braces -1.2, Whitening -1.5.
+- Normal-price patients: Cleaning 45, Filling 35, Root Canal 20, Braces 8, Whitening 15 (+/-10% noise).
+- Three bad rows are added on purpose (missing value, negative price, duplicate).
+
 ## Simplifications
-- Patients: random 10 to 50 per service, per branch, per month.
-- Prices and costs stay the same for 2 years.
+- Service costs, rent and salaries stay the same for 2 years.
+- All branches have the same patient demand.
 - Capacity is only recorded. It does not limit patient numbers.
-- Braces volume (10 to 50) is likely higher than in a real clinic.

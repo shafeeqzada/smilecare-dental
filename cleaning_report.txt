@@ -1,0 +1,4 @@
+Duplicate rows removed: 1
+Rows with missing patients removed: 1
+Rows with wrong price removed: 1
+Final rows: 358
